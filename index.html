@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className = "js";</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PureVow · 心印 — App Support</title>
+<meta name="description" content="Support for PureVow (心印), an offline-first habit and vow garden app for iPhone.">
+<style>
+  :root {
+    --paper: #F5EFE2;
+    --paper-card: #FBF7EE;
+    --ink: #2C2A26;
+    --ink-soft: #5E564A;
+    --line: #D9CDB6;
+    --accent: #6E856B;
+    --seal: #A23B2E;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Songti SC", "STSong", "Noto Serif CJK SC", "Noto Serif TC", Georgia, serif;
+    line-height: 1.75;
+    font-size: 17px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+  header { text-align: center; margin-bottom: 20px; }
+  .seal {
+    display: inline-block; width: 52px; height: 52px; line-height: 52px;
+    border: 2px solid var(--seal); border-radius: 6px; color: var(--seal);
+    font-size: 28px; margin-bottom: 12px;
+  }
+  h1 { font-size: 28px; margin: 0 0 4px; font-weight: 600; letter-spacing: 0.02em; }
+  .sub { color: var(--ink-soft); margin: 0; font-size: 15px; }
+  .langs { display: none; }
+  .js .langs { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin: 18px 0 8px; }
+  .langs button {
+    font: inherit; font-size: 15px; cursor: pointer;
+    background: transparent; color: var(--ink-soft);
+    border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px;
+  }
+  .langs button[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+  section.lang {
+    background: var(--paper-card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 26px 24px; margin-top: 18px;
+  }
+  h2 { font-size: 22px; margin: 0 0 6px; font-weight: 600; }
+  h3 { font-size: 18px; margin: 26px 0 6px; font-weight: 600; color: var(--accent); }
+  p, li, dd { color: var(--ink); }
+  .tagline { color: var(--ink-soft); margin: 0 0 12px; }
+  dl { margin: 6px 0; }
+  dt { font-weight: 600; margin-top: 14px; }
+  dd { margin: 2px 0 0; }
+  .contact {
+    border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px;
+    padding: 12px 16px; margin: 18px 0 4px;
+  }
+  .contact p { margin: 2px 0; }
+  .privacy-link {
+    display: block; text-align: center; margin-top: 22px; padding: 14px 16px;
+    border: 1px solid var(--accent); border-radius: 10px; font-size: 17px;
+  }
+  a { color: var(--accent); }
+  .privacy-link a { font-weight: 600; text-decoration: none; }
+  footer { text-align: center; color: var(--ink-soft); font-size: 14px; margin-top: 32px; }
+  @media (max-width: 480px) {
+    body { font-size: 16px; }
+    .wrap { padding: 28px 14px 48px; }
+    section.lang { padding: 20px 16px; }
+    h1 { font-size: 24px; }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #1F1C18; --paper-card: #28241F; --ink: #EDE4D3; --ink-soft: #B8AD9A; --line: #3E3830; --accent: #9DB59A; --seal: #D0705F; }
+    .langs button[aria-pressed="true"] { color: #1F1C18; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="seal" aria-hidden="true">印</div>
+    <h1>PureVow · 心印</h1>
+    <p class="sub">App Support · 支援 · 支持</p>
+  </header>
+
+  <nav class="langs" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">English</button>
+    <button type="button" data-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+    <button type="button" data-lang="zh-Hans" aria-pressed="false">简体中文</button>
+  </nav>
+
+  <!-- English -->
+  <section class="lang" id="en" lang="en">
+    <h2>App Support</h2>
+    <p class="tagline">PureVow — Habit &amp; Vow Garden</p>
+    <p>PureVow is a small, offline-first app for becoming who you want to be. It draws on an idea from manifestation and positive psychology: instead of fighting an old habit, you write a vow for the person you want to become, plant it as a seed in your garden, and press and hold once a day to place your seal. No account or sign-in is needed, and the app works without an internet connection.</p>
+
+    <div class="contact">
+      <p><strong>Contact:</strong> <a href="mailto:myang126@asu.edu">myang126@asu.edu</a></p>
+      <p>If something doesn't work, or you have an idea, write to me. I usually reply within 2–3 business days.</p>
+    </div>
+
+    <h3>Common questions</h3>
+    <dl>
+      <dt>Where is my data stored?</dt>
+      <dd>Your vows, seals, journal and settings are saved only on your device. PureVow does not upload them or send them to a server.</dd>
+
+      <dt>How do I back up or move my data?</dt>
+      <dd>Open the settings page in the app and export a backup. Your phone's share menu lets you save it wherever you like. To restore, paste the backup back in on the same settings page (import).</dd>
+
+      <dt>Why does the app ask about notifications?</dt>
+      <dd>Only if you turn on the daily watering reminder. The reminder is scheduled on your device. If you don't allow notifications, everything else in the app still works.</dd>
+
+      <dt>Can I change the language?</dt>
+      <dd>Yes. PureVow is available in English, Traditional Chinese and Simplified Chinese, and you can switch between them in the app's settings.</dd>
+    </dl>
+
+    <p class="privacy-link"><a href="./privacy.html">Privacy Policy →</a></p>
+  </section>
+
+  <!-- Traditional Chinese -->
+  <section class="lang" id="zh-Hant" lang="zh-Hant" hidden>
+    <h2>支援</h2>
+    <p class="tagline">心印 PureVow・立願與習慣</p>
+    <p>心印是一個小巧、離線優先的 App，陪你慢慢成為你想成為的人。它的想法來自顯化法則和正面心理學：與其和舊習慣硬碰硬，不如為想成為的自己寫下一個願，把它種成願園裡的一顆種子，每天長按一次落印。不需要註冊或登入，沒有網路也能使用。</p>
+
+    <div class="contact">
+      <p><strong>聯絡方式：</strong><a href="mailto:myang126@asu.edu">myang126@asu.edu</a></p>
+      <p>如果遇到問題，或有什麼想法，歡迎寫信給我。通常會在 2–3 個工作天內回覆。</p>
+    </div>
+
+    <h3>常見問題</h3>
+    <dl>
+      <dt>我的資料存在哪裡？</dt>
+      <dd>你的願、落印、手記和設定只存在你的裝置上。心印不會上傳這些資料，也不會傳到伺服器。</dd>
+
+      <dt>怎麼備份或搬移資料？</dt>
+      <dd>在 App 的設定頁匯出備份，手機會打開分享選單，由你決定存到哪裡。要還原時，在同一個設定頁把備份貼回來（匯入）即可。</dd>
+
+      <dt>為什麼 App 會詢問通知權限？</dt>
+      <dd>只有在你打開「每日澆水提醒」時才會詢問。提醒是在你的裝置上排定的。就算不允許通知，App 其他功能也照常可以使用。</dd>
+
+      <dt>可以切換語言嗎？</dt>
+      <dd>可以。心印支援英文、繁體中文和簡體中文，可以在 App 的設定裡切換。</dd>
+    </dl>
+
+    <p class="privacy-link"><a href="./privacy.html?lang=zh-Hant">隱私權政策 →</a></p>
+  </section>
+
+  <!-- Simplified Chinese -->
+  <section class="lang" id="zh-Hans" lang="zh-Hans" hidden>
+    <h2>支持</h2>
+    <p class="tagline">心印 PureVow・立愿与习惯</p>
+    <p>心印是一个小巧、离线优先的 App，陪你慢慢成为你想成为的人。它的想法来自显化法则和正面心理学：与其和旧习惯硬碰硬，不如为想成为的自己写下一个愿，把它种成愿园里的一颗种子，每天长按一次落印。不需要注册或登录，没有网络也能使用。</p>
+
+    <div class="contact">
+      <p><strong>联系方式：</strong><a href="mailto:myang126@asu.edu">myang126@asu.edu</a></p>
+      <p>如果遇到问题，或者有什么想法，欢迎给我写信。通常会在 2–3 个工作日内回复。</p>
+    </div>
+
+    <h3>常见问题</h3>
+    <dl>
+      <dt>我的数据存在哪里？</dt>
+      <dd>你的愿、落印、手记和设置只存在你的设备上。心印不会上传这些数据，也不会传到服务器。</dd>
+
+      <dt>怎么备份或迁移数据？</dt>
+      <dd>在 App 的设置页导出备份，手机会打开分享菜单，由你决定存到哪里。要恢复时，在同一个设置页把备份粘贴回来（导入）即可。</dd>
+
+      <dt>为什么 App 会询问通知权限？</dt>
+      <dd>只有在你打开「每日浇水提醒」时才会询问。提醒是在你的设备上安排的。即使不允许通知，App 的其他功能也照常可以使用。</dd>
+
+      <dt>可以切换语言吗？</dt>
+      <dd>可以。心印支持英文、繁体中文和简体中文，可以在 App 的设置里切换。</dd>
+    </dl>
+
+    <p class="privacy-link"><a href="./privacy.html?lang=zh-Hans">隐私政策 →</a></p>
+  </section>
+
+  <footer>PureVow · 心印 · <a href="./privacy.html" data-t="priv">Privacy Policy</a></footer>
+</div>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.langs button');
+    var sections = document.querySelectorAll('section.lang');
+    var footPriv = { en: "Privacy Policy", "zh-Hant": "隱私權政策", "zh-Hans": "隐私政策" };
+    function show(lang) {
+      sections.forEach(function (s) { s.hidden = (s.id !== lang); });
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+      document.documentElement.lang = lang;
+      var f = document.querySelector('[data-t="priv"]');
+      if (f) { f.textContent = footPriv[lang]; f.href = lang === "en" ? "./privacy.html" : "./privacy.html?lang=" + lang; }
+    }
+    buttons.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.lang); }); });
+    // Default language is English; ?lang= or #anchor can pick another.
+    var wanted = new URLSearchParams(location.search).get('lang') || location.hash.slice(1) || 'en';
+    if (['en', 'zh-Hant', 'zh-Hans'].indexOf(wanted) === -1) wanted = 'en';
+    show(wanted);
+  })();
+</script>
+<noscript><style>section.lang[hidden] { display: block; }</style></noscript>
+</body>
+</html>
